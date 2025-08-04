@@ -1,9 +1,9 @@
 import React from "react";
+import Header from "./components/Header/Header";
+import Footer from "./components/Footer/Footer";
 import { Outlet } from "react-router-dom";
-import Header from "./components/header/header";
-import Footer from "./components/footer/footer";
 
-const Layout = () => {
+function Layout() {
   return (
     <>
       <Header />
@@ -11,6 +11,6 @@ const Layout = () => {
       <Footer />
     </>
   );
-};
+}
 
 export default Layout;
